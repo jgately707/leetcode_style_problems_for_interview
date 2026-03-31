@@ -1,0 +1,14 @@
+{
+  "name": "javascript-practice-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local JavaScript interview practice problems with Jest tests.",
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
+
